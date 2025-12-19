@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projects Section - Developer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#36e27b",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#112117",
+                        "surface-dark": "#1b3224", // Custom surface color from example
+                        "text-secondary": "#95c6a9", // Custom secondary text from example
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<div class="w-full border-b border-solid border-b-gray-200 dark:border-b-[#254632]">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-10 py-3">
+<header class="flex items-center justify-between whitespace-nowrap">
+<div class="flex items-center gap-4 text-slate-900 dark:text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined text-2xl">code</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">DevPortfolio</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-9">
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">About</a>
+<a class="text-primary text-sm font-medium leading-normal" href="#">Projects</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary text-[#122118] text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">
+<span class="truncate">Hire Me</span>
+</button>
+</div>
+<!-- Mobile Menu Icon -->
+<div class="md:hidden text-slate-900 dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</div>
+</header>
+</div>
+</div>
+<!-- Main Content -->
+<main class="flex-grow flex justify-center py-10 px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col max-w-[1280px] w-full gap-8">
+<!-- Section Header -->
+<div class="flex flex-col gap-4 text-center sm:text-left">
+<h1 class="text-4xl font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-white">
+                    Featured Projects
+                </h1>
+<p class="text-slate-500 dark:text-text-secondary text-lg max-w-2xl">
+                    A collection of my recent work in web development, mobile apps, and UI design.
+                </p>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-3 py-2 flex-wrap">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-[#122118] px-6 transition-transform hover:scale-105 active:scale-95">
+<span class="text-sm font-bold leading-normal">All</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-[#254632] px-6 transition-colors hover:bg-gray-300 dark:hover:bg-[#366044]">
+<span class="text-slate-700 dark:text-white text-sm font-medium leading-normal">Web Development</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-[#254632] px-6 transition-colors hover:bg-gray-300 dark:hover:bg-[#366044]">
+<span class="text-slate-700 dark:text-white text-sm font-medium leading-normal">Mobile Apps</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-gray-200 dark:bg-[#254632] px-6 transition-colors hover:bg-gray-300 dark:hover:bg-[#366044]">
+<span class="text-slate-700 dark:text-white text-sm font-medium leading-normal">UI Design</span>
+</button>
+</div>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-4">
+<!-- Project Card 1: FinTech Dashboard -->
+<div class="group relative flex flex-col overflow-hidden rounded-xl bg-white dark:bg-surface-dark shadow-sm border border-gray-200 dark:border-transparent transition-all duration-300 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50">
+<div class="w-full aspect-video bg-cover bg-center bg-no-repeat relative overflow-hidden" data-alt="Modern dark themed financial dashboard interface with charts" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBq8XwihhxBDMf0HV6dEGrousv5xJeTdqR40svG0QHpNfIphiFHVFEcUUE8grTtzkaF7qVkY7_szcgRyivvisEYFGWbRmT9fc9uf-E1p8ACDfoorQ2NMTUgLSeJs6wW9WkXiwFSh-8khB708Ckh3p44jRWwSGzXMMlBG0ChELwIlpiBWUVCvEfojC4fSxv9d7lBiy4BH5V9Kou4N-BVwhsAl_tob8yOhqw4iN_gzEK3hWCq1x-NN0z663U7I1yT_xubSeFpxMZd2ZM");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<div class="flex flex-col gap-4 p-6 flex-grow">
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">React</span>
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">D3.js</span>
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">Firebase</span>
+</div>
+<div>
+<h3 class="text-2xl font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">
+                                FinTech Dashboard
+                            </h3>
+<p class="text-slate-600 dark:text-text-secondary text-base leading-relaxed">
+                                A real-time data visualization tool for tracking crypto assets and managing portfolios with live market updates and predictive analytics.
+                            </p>
+</div>
+<div class="mt-auto pt-4 flex items-center gap-4">
+<a class="flex items-center justify-center h-10 px-5 rounded-full bg-primary text-[#122118] text-sm font-bold transition-transform hover:-translate-y-0.5 active:translate-y-0" href="#">
+                                View Live Demo
+                            </a>
+<a class="flex items-center justify-center size-10 rounded-full border border-gray-300 dark:border-[#95c6a9] text-slate-700 dark:text-[#95c6a9] hover:bg-gray-100 dark:hover:bg-[#254632] transition-colors" href="#" title="View Code">
+<span class="material-symbols-outlined text-xl">code</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 2: Health Tracker App -->
+<div class="group relative flex flex-col overflow-hidden rounded-xl bg-white dark:bg-surface-dark shadow-sm border border-gray-200 dark:border-transparent transition-all duration-300 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50">
+<div class="w-full aspect-video bg-cover bg-center bg-no-repeat relative overflow-hidden" data-alt="Mobile application screens showing health statistics and running routes" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBbtCyPU8fDLKMLL80a9TTNC5lVkT-U6hADWzZuo0us8h6Sbjh8OohTtvfhq4904ifB3_CMFiCvQBhCcqBQywRu1USPEJduQEgNYgsUMzrXT41cu9FTFFN732eY6S7A4xhEYdxinFfRdm4w8JuKUhiDAEdN0_0s03i6nBGeiziGXM7WB61bsxm6EJxOgmjd0xfrqn71Oz7ln_ekLqFQKdPyDzRs5bebxamr-PmbkbzzhE6WjnJnagkUX2vvSH3hAL9g-0fLxkcOkcw");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<div class="flex flex-col gap-4 p-6 flex-grow">
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">Flutter</span>
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">Dart</span>
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">SQLite</span>
+</div>
+<div>
+<h3 class="text-2xl font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">
+                                Health Tracker App
+                            </h3>
+<p class="text-slate-600 dark:text-text-secondary text-base leading-relaxed">
+                                Cross-platform mobile application for tracking daily caloric intake, monitoring workout routines, and visualizing progress over time.
+                            </p>
+</div>
+<div class="mt-auto pt-4 flex items-center gap-4">
+<a class="flex items-center justify-center h-10 px-5 rounded-full bg-primary text-[#122118] text-sm font-bold transition-transform hover:-translate-y-0.5 active:translate-y-0" href="#">
+                                View Case Study
+                            </a>
+<a class="flex items-center justify-center size-10 rounded-full border border-gray-300 dark:border-[#95c6a9] text-slate-700 dark:text-[#95c6a9] hover:bg-gray-100 dark:hover:bg-[#254632] transition-colors" href="#" title="View Code">
+<span class="material-symbols-outlined text-xl">code</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 3: E-commerce Platform -->
+<div class="group relative flex flex-col overflow-hidden rounded-xl bg-white dark:bg-surface-dark shadow-sm border border-gray-200 dark:border-transparent transition-all duration-300 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50">
+<div class="w-full aspect-video bg-cover bg-center bg-no-repeat relative overflow-hidden" data-alt="Minimalist e-commerce website product page with clean typography" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCddlyhIBPEq06Ust9nmAQG3UUYZGgy-akhc4d1dwHUmT3hjOBeL7_MAuBpxMTADRpfSn7lqzYkP2V5RXVyxdUI6GH9X2D5TAP4qj86f0W7yJPrOaZCCylRsrw_aukXgvNVPE8f_Kx4H9HJCjZYq4SxdU5a3CHBzZ_F4tE2av87jNbuehB6RLabxOYiRI9Npb3gAu83YBv8lKf62F_IVnUKDup-Dl6acNZ8umxcXCS0wCR5cFWw9B9PtnXFt-FeLYdrRa7gXZM0VJs");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<div class="flex flex-col gap-4 p-6 flex-grow">
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">Next.js</span>
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">Stripe</span>
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">Tailwind</span>
+</div>
+<div>
+<h3 class="text-2xl font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">
+                                ShopFlow Commerce
+                            </h3>
+<p class="text-slate-600 dark:text-text-secondary text-base leading-relaxed">
+                                A high-performance headless e-commerce solution featuring server-side rendering, seamless payment integration, and a custom CMS.
+                            </p>
+</div>
+<div class="mt-auto pt-4 flex items-center gap-4">
+<a class="flex items-center justify-center h-10 px-5 rounded-full bg-primary text-[#122118] text-sm font-bold transition-transform hover:-translate-y-0.5 active:translate-y-0" href="#">
+                                View Live Demo
+                            </a>
+<a class="flex items-center justify-center size-10 rounded-full border border-gray-300 dark:border-[#95c6a9] text-slate-700 dark:text-[#95c6a9] hover:bg-gray-100 dark:hover:bg-[#254632] transition-colors" href="#" title="View Code">
+<span class="material-symbols-outlined text-xl">code</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Project Card 4: AI Chat Interface -->
+<div class="group relative flex flex-col overflow-hidden rounded-xl bg-white dark:bg-surface-dark shadow-sm border border-gray-200 dark:border-transparent transition-all duration-300 hover:shadow-lg hover:border-primary/50 dark:hover:border-primary/50">
+<div class="w-full aspect-video bg-cover bg-center bg-no-repeat relative overflow-hidden" data-alt="Futuristic chat interface with AI bot avatar and message bubbles" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBvP7YDSSgevbOWPoakKEUEfS-EHwDmw5cBtjEZ4PTnrVksyf8_IfqGGuaZQ_nd2Y8-O1FYyW6s9QOBDqzVf0Vsy4xZ_86GPkNo73JI5sYKh4bG9Tn-dg3raK4xhMfK28cZ9uO2Yl2uRPvw7hcvDm75Lmofo5UZDRDWwZMXc3a_SvWclarrgqtw6wircxS1WH3gBkPD8HMZMhKTfVW6DGxTFo3AASfEWmVPJKuApiJajBVU0-eChnBbdMHi7RjibRiibt30BCEf54Y");'>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<div class="flex flex-col gap-4 p-6 flex-grow">
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">OpenAI API</span>
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">TypeScript</span>
+<span class="inline-flex items-center rounded-full bg-gray-100 dark:bg-[#254632] px-3 py-1 text-xs font-medium text-slate-600 dark:text-[#95c6a9]">Node.js</span>
+</div>
+<div>
+<h3 class="text-2xl font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">
+                                NeuroChat AI
+                            </h3>
+<p class="text-slate-600 dark:text-text-secondary text-base leading-relaxed">
+                                An intelligent conversational interface leveraging large language models to provide context-aware assistance for coding tasks.
+                            </p>
+</div>
+<div class="mt-auto pt-4 flex items-center gap-4">
+<a class="flex items-center justify-center h-10 px-5 rounded-full bg-primary text-[#122118] text-sm font-bold transition-transform hover:-translate-y-0.5 active:translate-y-0" href="#">
+                                View Live Demo
+                            </a>
+<a class="flex items-center justify-center size-10 rounded-full border border-gray-300 dark:border-[#95c6a9] text-slate-700 dark:text-[#95c6a9] hover:bg-gray-100 dark:hover:bg-[#254632] transition-colors" href="#" title="View Code">
+<span class="material-symbols-outlined text-xl">code</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom CTA -->
+<div class="flex justify-center mt-8 mb-12">
+<button class="group flex items-center gap-2 text-slate-500 dark:text-text-secondary hover:text-slate-900 dark:hover:text-white font-medium transition-colors">
+<span>View Archived Projects</span>
+<span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+</div>
+</div>
+</main>
+</body></html>
